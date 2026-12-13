@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 20px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  background: linear-gradient(to right, #f0f8ff, #e6f7ff);
+}
+
+h1 {
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 24px;
+  color: #007bff;
+  text-decoration: underline;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.card {
+  max-width: 729px;
+  margin: 0 auto;
+  padding: 33px 18px 32px 50px;
+  background: #fff;
+  border: 2px solid #007bff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-bottom: 14px;
+  text-align: center;
+  font-size: 16px;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  position: relative;
+  margin-bottom: 7px;
+  padding: 6px 10px 6px 25px;
+  font-size: 13px;
+  line-height: 16px;
+  border: 1px solid;
+  border-radius: 6px;
+}
+
+li:last-child {
+  margin-bottom: 0;
+}
+
+/* Kvadrat marker */
+li::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 13px;
+  width: 4px;
+  height: 4px;
+  background: #333;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 13px;
+}
+
+.color     { background: #ffcccc; border-color: #e89a9a; }
+.bg        { background: #ccffcc; border-color: #8fd98f; }
+.size      { background: #ccccff; border-color: #7f7fd0; }
+.text      { background: #ffffcc; border-color: #d9d98c; }
+.border    { background: #ffccff; border-color: #d98cd9; }
+.radius    { background: #ccffff; border-color: #8cd3d3; }
+.list      { background: #ff9966; border-color: #c65a2a; }
+.animation { background: #99ff99; border-color: #2e9e2e; }
+.flexbox   { background: #6699ff; border-color: #2a4fb0; }
+.grid      { background: #ff6699; border-color: #c2255c; }
